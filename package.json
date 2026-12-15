@@ -1,9 +1,14 @@
 {
-  "name": "integration-solutions-qa",
+  "name": "prueba-sdlc",
   "version": "1.0.0",
-  "description": "Repositorio para evaluación de calidad y seguridad",
+  "description": "Repositorio para evaluacion de calidad y seguridad - Integration Solutions",
+  "main": "calculadora.js",
   "scripts": {
-    "test": "jest --coverage"
+    "test": "jest --coverage",
+    "test:unit": "jest --coverage"
+  },
+  "dependencies": {
+    "lodash": "4.17.15"
   },
   "devDependencies": {
     "jest": "^29.7.0"

@@ -1,15 +1,18 @@
-const { sumar, restar, dividir } = require('./calculadora');
+const { sumar, restar, dividir, obtenerPrimero } = require('./calculadora');
 
-test('Suma 1 + 2 para que dé 3', () => {
+test('Suma 1 + 2 para que de 3', () => {
     expect(sumar(1, 2)).toBe(3);
 });
 
-// Prueba diseñada para fallar a propósito según el requerimiento de la evaluación
-test('Resta 5 - 2 para que dé 10 (ESTA PRUEBA FALLARÁ)', () => {
+// Prueba disenada para fallar a proposito (requerimiento Parte 1)
+test('Resta 5 - 2 para que de 10 (FALLA A PROPOSITO)', () => {
     expect(restar(5, 2)).toBe(10);
 });
 
-test('Divide 10 / 2 para que dé 5', () => {
+test('Divide 10 / 2 para que de 5', () => {
     expect(dividir(10, 2)).toBe(5);
 });
-// No testeamos la función 'multiplicar' para dejar código sin cobertura
+
+test('Obtiene primer elemento de lista', () => {
+    expect(obtenerPrimero([10, 20, 30])).toBe(10);
+});
