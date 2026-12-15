@@ -8,7 +8,7 @@
     "test:unit": "jest --coverage"
   },
   "dependencies": {
-    "lodash": "4.17.15"
+    "lodash": "4.17.20"
   },
   "devDependencies": {
     "jest": "^29.7.0"
